@@ -1,0 +1,56 @@
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+
+.accortion{
+width: 300px;
+}
+
+
+.accortion-item{
+    margin-bottom: 5px;
+}
+
+.accortion-header{
+    background-color: #000000;
+    padding: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+}
+
+.accortion-content{
+    max-height: 0;
+    transition: max-height .6s ease;
+    padding:10px;
+    overflow: hidden;
+    background-color: #333333;
+    color: white;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
